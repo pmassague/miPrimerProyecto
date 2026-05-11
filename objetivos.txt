@@ -1,0 +1,3 @@
+Aprender a usar herramientas como GitHub y GitKraken.
+Aprender nuevos lenguajes como JavaScript.
+Aprender a maquetar con HTML y CSS en el front-end.
