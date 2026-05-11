@@ -1,1 +1,2 @@
 Aprender a usar herramientas como GitHub y GitKraken.
+Aprender nuevos lenguajes como JavaScript.
